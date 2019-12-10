@@ -12,18 +12,18 @@ This repository contains all the tools you need to start building a modern [Gute
 * Etc.
 
 ## Table of contents
-- [Installation and Requirements](https://github.com/infinum/eightshift-blocks/wiki/Instalation-and-Requirements)
-- [Register Webpack](https://github.com/infinum/eightshift-blocks/wiki/Register-webpack)
-- [Setup Blocks](https://github.com/infinum/eightshift-blocks/wiki/Setup-Blocks)
-- [Setup Enqueue](https://github.com/infinum/eightshift-blocks/wiki/Setup-Enqueue)
-- [Folder Structure Blocks](https://github.com/infinum/eightshift-blocks/wiki/Folder-Structure-Blocks)
-- [Folder Structure Block](https://github.com/infinum/eightshift-blocks/wiki/Folder-Structure-Block)
-- [Folder Structure Block Manifest](https://github.com/infinum/eightshift-blocks/wiki/Folder-Structure-Block-Manifest)
-- [Folder Structure Component](https://github.com/infinum/eightshift-blocks/wiki/Folder-Structure-Component)
-- [Folder Structure Block From Component](https://github.com/infinum/eightshift-blocks/wiki/Folder-Structure-Block-From-Component)
-- [Tips](https://github.com/infinum/eightshift-blocks/wiki/Tips)
+- [Installation and Requirements](https://github.com/infinum/eightshift-frontend-libs/wiki/Instalation-and-Requirements)
+- [Register Webpack](https://github.com/infinum/eightshift-frontend-libs/wiki/Register-webpack)
+- [Setup Blocks](https://github.com/infinum/eightshift-frontend-libs/wiki/Setup-Blocks)
+- [Setup Enqueue](https://github.com/infinum/eightshift-frontend-libs/wiki/Setup-Enqueue)
+- [Folder Structure Blocks](https://github.com/infinum/eightshift-frontend-libs/wiki/Folder-Structure-Blocks)
+- [Folder Structure Block](https://github.com/infinum/eightshift-frontend-libs/wiki/Folder-Structure-Block)
+- [Folder Structure Block Manifest](https://github.com/infinum/eightshift-frontend-libs/wiki/Folder-Structure-Block-Manifest)
+- [Folder Structure Component](https://github.com/infinum/eightshift-frontend-libs/wiki/Folder-Structure-Component)
+- [Folder Structure Block From Component](https://github.com/infinum/eightshift-frontend-libs/wiki/Folder-Structure-Block-From-Component)
+- [Tips](https://github.com/infinum/eightshift-frontend-libs/wiki/Tips)
 
 ## Helpers
-- [Helper JavaScript Dynamic Import](https://github.com/infinum/eightshift-blocks/wiki/Helper-JavaScript-Dynamic-Import)
-- [Helper JavaScript GetActions](https://github.com/infinum/eightshift-blocks/wiki/Helper-JavaScript-GetActions)
-- [Helper PHP Render Block View](https://github.com/infinum/eightshift-blocks/wiki/Helper-PHP-Render-Block-View)
+- [Helper JavaScript Dynamic Import](https://github.com/infinum/eightshift-frontend-libs/wiki/Helper-JavaScript-Dynamic-Import)
+- [Helper JavaScript GetActions](https://github.com/infinum/eightshift-frontend-libs/wiki/Helper-JavaScript-GetActions)
+- [Helper PHP Render Block View](https://github.com/infinum/eightshift-frontend-libs/wiki/Helper-PHP-Render-Block-View)
