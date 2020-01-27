@@ -1,1 +1,2 @@
-**For the full documentation please check this [link](https://infinum.github.io/eightshift-frontend-libs).**
+## :mortar_board: Documentaiton
+**For more documentation details follow [this link](https://infinum.github.io/eightshift-docs).**
